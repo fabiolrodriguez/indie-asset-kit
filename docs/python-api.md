@@ -2,7 +2,7 @@
 
 The supported package-level interface includes `generate`, `generate_batch`,
 `GenerationResult`, `BatchResult`, `Canvas`, `Palette`, `get_palette`,
-`list_palettes`, `get_generator`, `list_generators`, `Recipe`, `load_recipe`,
+`list_palettes`, `load_palette`, `get_generator`, `list_generators`, `Recipe`, `load_recipe`,
 `generate_from_recipe` and `__version__`. Additional reusable drawing functions
 are documented in [primitives and effects](primitives-effects.md).
 
@@ -35,7 +35,8 @@ parameters and palette. Metadata is JSON-compatible reproduction information.
 Path. The metadata option writes a companion JSON file. Save does not silently
 replace files. Validation errors raise `ValueError`; filesystem errors retain
 their normal Python exception types. Image data remains mutable: copy a canvas
-before making independent edits.
+before making independent edits. Metadata describes original generation inputs;
+it does not record arbitrary pixel edits made afterward.
 
 ## Batches
 

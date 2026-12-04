@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "clean_wheel_api_cli": "passed",
+    "committed_recipes": "6 validated",
+    "cross_process_hash_seeds": "1 and 9876 match",
+    "documented_python_snippets": "14 passed",
+    "gallery_reproducibility": "passed pixel/PNG repeat within same environment",
+    "mkdocs_strict": "passed",
+    "mypy_strict_src": "passed",
+    "offline_socket_blocked": "all 5 generators passed in separate processes",
+    "python_example_scripts": "2 passed",
+    "ruff_check": "passed",
+    "ruff_format_check": "passed",
+    "sdist_and_wheel_build": "passed --no-isolation",
+    "sdist_tests": "203 passed"
+  },
+  "coverage": {
+    "covered_branches": 273,
+    "covered_lines": 960,
+    "excluded_lines": 9,
+    "missing_branches": 17,
+    "missing_lines": 12,
+    "num_branches": 290,
+    "num_partial_branches": 17,
+    "num_statements": 972,
+    "percent_branches_covered": 94.13793103448276,
+    "percent_branches_covered_display": "94",
+    "percent_covered": 97.70206022187004,
+    "percent_covered_display": "98",
+    "percent_statements_covered": 98.76543209876543,
+    "percent_statements_covered_display": "99"
+  },
+  "date": "2026-12-04",
+  "not_executed": [
+    "Linux CI",
+    "Windows CI",
+    "additional Python versions",
+    "Godot runtime import",
+    "exhaustive supported dependency-version combinations"
+  ],
+  "platform": "macOS arm64",
+  "python": "3.11.2",
+  "tests_passed": 203,
+  "version": "0.1.0"
+}

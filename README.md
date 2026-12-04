@@ -6,7 +6,7 @@ Indie Asset Kit (IAK) is an offline, deterministic, engine-agnostic Python
 framework for procedural game assets. It combines a small drawing core, reusable
 effects, original palettes, validated recipes and a command-line interface.
 
-Version **0.1.0** is an early development release. The initial implementation
+Version **0.1.0** is an early development version. The initial implementation
 contains five generators; API and visual output may change during 0.x development.
 See [ROADMAP.md](ROADMAP.md) for status and planned work. Packages and releases
 have not been published as part of the bootstrap.

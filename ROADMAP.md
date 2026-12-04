@@ -2,17 +2,18 @@
 
 ## Bootstrap milestones
 
-The bootstrap implementation is under integration. A milestone is complete only
-after its code, documentation and relevant checks have been verified centrally.
+The initial MVP is implemented and locally validated on macOS arm64 with Python
+3.11.2. See [delivery report](docs/bootstrap-report.md) for evidence and limits.
+Configured cross-platform CI has not been executed remotely during bootstrap.
 
 | Milestone | Scope | Status |
 |---|---|---|
-| 0 | Packaging, architecture, agent guidance, tooling and CI | Implemented; validation pending |
-| 1 | Canvas, seeds, palettes, drawing, composition and effects | In progress |
-| 2 | Generator descriptors and five procedural generators | In progress |
-| 3 | Safe recipes, discovery and CLI | In progress |
-| 4 | PNG, batches, sheets, metadata and reproducible gallery | In progress |
-| 5 | Integration, independent review, wheel smoke and hardening | Pending |
+| 0 | Packaging, architecture, agent guidance, tooling and CI | Complete; remote CI awaits authorized push |
+| 1 | Canvas, seeds, palettes, drawing, composition and effects | Complete |
+| 2 | Generator descriptors and five procedural generators | Complete |
+| 3 | Safe recipes, discovery and CLI | Complete |
+| 4 | PNG, batches, sheets, metadata and reproducible gallery | Complete; gallery visually inspected |
+| 5 | Integration, independent review, wheel smoke and hardening | Complete for local MVP gates |
 
 ## Next development work
 

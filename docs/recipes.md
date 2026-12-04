@@ -42,6 +42,8 @@ Unknown fields are errors. Types are validated without string-to-number or
 string-to-boolean coercion. Nonfinite numbers are rejected. YAML/JSON files must
 be UTF-8 and no larger than 1 MiB. Duplicate mapping fields and unsafe YAML
 constructs are rejected. Files must use `.yaml`, `.yml` or `.json` extensions.
+Configuration structure is also bounded to 16,384 nodes and 32 nesting levels;
+YAML has a 16,384-token limit before construction.
 
 Batch allocation is capped at 16,777,216 source pixels. Composite sheet limits
 are checked separately; a valid batch can still exceed a sheet limit with large
