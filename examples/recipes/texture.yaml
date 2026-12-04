@@ -1,0 +1,16 @@
+schema_version: 1
+generator: texture
+seed: 31415
+count: 4
+width: 64
+height: 64
+palette: retro_space
+parameters:
+  pattern: noise
+  scale: 8
+  octaves: 3
+  contrast: 1.3
+export:
+  spritesheet: true
+  metadata: true
+  columns: 2

@@ -1,0 +1,10 @@
+name: Feature request
+description: Describe a concrete procedural asset workflow
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow and expected benefit
+      description: Explain the asset you need, existing workaround, and suggested parameters or examples.
+    validations:
+      required: true

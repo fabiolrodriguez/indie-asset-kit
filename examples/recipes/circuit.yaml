@@ -1,0 +1,10 @@
+schema_version: 1
+generator: circuit
+seed: 2718
+width: 256
+height: 192
+palette: verdant
+parameters:
+  density: 0.65
+  grid: 8
+  trace_width: 1

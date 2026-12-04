@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a reproducible problem
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Include the recipe, seed, command, expected result, and actual result. Remove private paths and data.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include iak doctor output, Python version, OS, and installed dependency versions.
+    validations:
+      required: true

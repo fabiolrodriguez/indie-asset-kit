@@ -1,0 +1,7 @@
+include AGENTS.md CHANGELOG.md CODE_OF_CONDUCT.md CONTRIBUTING.md ROADMAP.md SECURITY.md
+include mkdocs.yml .editorconfig .pre-commit-config.yaml
+recursive-include docs *.md
+recursive-include examples *.py *.yaml *.json *.png
+recursive-include scripts *.py
+recursive-include tests *.py
+recursive-include .github *.py *.yml *.md

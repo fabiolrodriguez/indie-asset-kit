@@ -1,0 +1,22 @@
+site_name: Indie Asset Kit
+site_description: Create game assets through algorithms, not generative AI.
+theme:
+  name: readthedocs
+nav:
+  - Introduction: index.md
+  - Get started: getting-started.md
+  - Python API: python-api.md
+  - CLI: cli.md
+  - Recipes: recipes.md
+  - Generators: generators.md
+  - Palettes: palettes.md
+  - Primitives and effects: primitives-effects.md
+  - Export: export.md
+  - Godot: godot.md
+  - Architecture: architecture.md
+  - Decisions: decisions.md
+  - Contributing: contributing.md
+  - Troubleshooting and FAQ: troubleshooting.md
+  - Licensing: licensing.md
+  - Bootstrap plan: implementation-plan.md
+  - Delivery report: bootstrap-report.md

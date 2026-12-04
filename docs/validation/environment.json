@@ -1,0 +1,63 @@
+{
+  "machine": "arm64",
+  "packages": {
+    "Pillow": {
+      "license": "MIT-CMU",
+      "version": "13.0.0"
+    },
+    "PyYAML": {
+      "license": "MIT",
+      "version": "6.0.4"
+    },
+    "annotated-types": {
+      "license": "MIT",
+      "version": "0.8.0"
+    },
+    "build": {
+      "license": "MIT",
+      "version": "1.6.1"
+    },
+    "mkdocs": {
+      "license": "BSD-2-Clause",
+      "version": "1.6.1"
+    },
+    "mypy": {
+      "license": "MIT",
+      "version": "1.20.2"
+    },
+    "pydantic": {
+      "license": "MIT",
+      "version": "2.14.4"
+    },
+    "pydantic-core": {
+      "license": "MIT",
+      "version": "2.50.5"
+    },
+    "pytest": {
+      "license": "MIT",
+      "version": "9.2.0"
+    },
+    "pytest-cov": {
+      "license": "MIT",
+      "version": "7.1.0"
+    },
+    "ruff": {
+      "license": "MIT",
+      "version": "0.17.6"
+    },
+    "setuptools": {
+      "license": "MIT",
+      "version": "84.2.1"
+    },
+    "typing-extensions": {
+      "license": "PSF-2.0",
+      "version": "4.16.0"
+    },
+    "typing-inspection": {
+      "license": "MIT",
+      "version": "0.4.5"
+    }
+  },
+  "python": "3.11.2",
+  "system": "Darwin"
+}
