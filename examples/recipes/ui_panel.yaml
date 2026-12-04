@@ -1,0 +1,16 @@
+schema_version: 1
+generator: ui_panel
+seed: 5772
+count: 4
+width: 96
+height: 64
+palette: ember
+parameters:
+  border: 2
+  corner_radius: 6
+  inset: 5
+  rivets: true
+export:
+  spritesheet: true
+  columns: 2
+  padding: 2

@@ -1,0 +1,16 @@
+schema_version: 1
+generator: spaceship
+seed: 4281
+count: 16
+width: 32
+height: 32
+palette: retro_space
+parameters:
+  complexity: 0.7
+  outline: true
+  engine_glow: true
+export:
+  spritesheet: true
+  metadata: true
+  columns: 4
+  padding: 0

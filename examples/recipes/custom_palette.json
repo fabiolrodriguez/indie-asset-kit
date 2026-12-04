@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "generator": "spaceship",
+  "seed": 42,
+  "width": 32,
+  "height": 32,
+  "palette": {
+    "name": "warm_metal",
+    "colors": ["#15121f", "#734f63", "#bf826d", "#edc28c", "#fff0c2"],
+    "roles": {
+      "background": "#15121f",
+      "outline": "#15121f",
+      "shadow": "#734f63",
+      "primary": "#bf826d",
+      "secondary": "#edc28c",
+      "accent": "#edc28c",
+      "highlight": "#fff0c2"
+    }
+  },
+  "parameters": {"complexity": 0.8}
+}

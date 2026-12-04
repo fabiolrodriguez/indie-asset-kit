@@ -229,3 +229,16 @@ def test_render_rejects_mismatched_parameter_schema(identifier: str) -> None:
         get_generator(identifier).render(
             32, 32, get_palette("retro_space"), random.Random(1), WrongParameters()
         )
+
+
+@pytest.mark.parametrize("width", [2049, True, "32"])
+def test_direct_texture_render_rejects_invalid_dimensions_before_allocation(width: object) -> None:
+    from indie_asset_kit.palettes import get_palette
+
+    definition = get_generator("texture")
+    with pytest.raises(ValueError, match="width must be an integer"):
+        definition.render(
+            width, 32, get_palette("retro_space"), random.Random(1), definition.parameters()
+        )  # type: ignore[arg-type]
+    with pytest.raises(ValueError, match="width must be an integer"):
+        definition.validate_size(width, 32)  # type: ignore[arg-type]

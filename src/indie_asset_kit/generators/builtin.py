@@ -17,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from pydantic import BaseModel, ConfigDict, Field
 
 from indie_asset_kit.core import Canvas, derive_seed
+from indie_asset_kit.core.validation import dimensions
 from indie_asset_kit.palettes import Palette
 
 Color = tuple[int, int, int, int]
@@ -61,6 +62,7 @@ class PanelParameters(Parameters):
 
 
 def _minimum(width: int, height: int, minimum: int, generator: str) -> None:
+    dimensions(width, height)
     if min(width, height) < minimum:
         raise ValueError(f"{generator} requires width and height >= {minimum}")
 
